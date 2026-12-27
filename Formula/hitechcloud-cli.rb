@@ -12,23 +12,23 @@ class HitechcloudCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.2.2/hitechcloud_0.2.2_darwin_arm64.tar.gz"
-      sha256 "183938c67b9512101a0b3bb71f370c555e49365a24812f1ffb78058e7462d9d3"
+      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.3.0/hitechcloud_0.3.0_darwin_arm64.tar.gz"
+      sha256 "d846bd594d2470be19fe4d3edd223425f018a492e283183da00a3a38bfee8be4"
     end
     on_intel do
-      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.2.2/hitechcloud_0.2.2_darwin_amd64.tar.gz"
-      sha256 "9bf12c550829073295a1a1fa45173bb0475760e5b030b5e52a6a389884a9d126"
+      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.3.0/hitechcloud_0.3.0_darwin_amd64.tar.gz"
+      sha256 "53df0d8977235b30d3f9c664e7973f9351e0ecb5c84d1d09687cb4fa1112dc77"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.2.2/hitechcloud_0.2.2_linux_arm64.tar.gz"
-      sha256 "7abb34220503e5985f98b332fca8e10bf62c11883749c217dcdbe623cc9c6ed3"
+      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.3.0/hitechcloud_0.3.0_linux_arm64.tar.gz"
+      sha256 "261bd0066b4b2d5d68de225740962a42f521488b6032288517a702fae7fe66c5"
     end
     on_intel do
-      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.2.2/hitechcloud_0.2.2_linux_amd64.tar.gz"
-      sha256 "92af6af227610d3417c653b7626d5952fe45603612210edf668e275fefbee325"
+      url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.3.0/hitechcloud_0.3.0_linux_amd64.tar.gz"
+      sha256 "24805631fff34fc225e6478726f0c4768eaab9e0748df1a8b3737696ccad4764"
     end
   end
 
