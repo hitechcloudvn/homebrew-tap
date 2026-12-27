@@ -6,6 +6,11 @@ class HitechcloudCli < Formula
   version "0.2.1"
   license "MIT"
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.2.1/hitechcloud_0.2.1_darwin_arm64.tar.gz"
@@ -26,11 +31,6 @@ class HitechcloudCli < Formula
       url "https://github.com/hitechcloudvn/hitechcloud-cli/releases/download/v0.2.1/hitechcloud_0.2.1_linux_amd64.tar.gz"
       sha256 "1ac1723dccc7145d82baef354964a9257f360e107d06c4d4428e2f7c890b63f3"
     end
-  end
-
-  livecheck do
-    url :stable
-    strategy :github_latest
   end
 
   def install
