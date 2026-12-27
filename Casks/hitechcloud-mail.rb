@@ -1,5 +1,5 @@
 cask "hitechcloud-mail" do
-  arch arm: "", intel: "-Intel"
+  arch intel: "-Intel"
 
   version "0.1.88-hitechcloud.1"
   sha256 arm:   "60805de4695eeb495baf7672841e0fb042e9cd556add4c770754259f6863b597",
@@ -16,7 +16,7 @@ cask "hitechcloud-mail" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "HiTechCloudMail.app"
 
