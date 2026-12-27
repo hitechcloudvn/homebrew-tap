@@ -1,0 +1,13 @@
+HiTechCloud logo files, unchanged, as published on https://hitechcloud.vn
+(downloaded 2026-12-27; no byte changed):
+
+hitechcloudvn.svg              https://vcdn-image-global.hitechcloud.vn/sites/hitechcloud/uploads/2025/01/hitechcloudvn.svg (header logo)
+hitechcloud500.png             https://vcdn-image-global.hitechcloud.vn/sites/hitechcloud/uploads/2025/01/hitechcloud500.png (site icon, the master for every app icon)
+cropped-hitechcloud500-*.png   the site's favicons (32, 180, 192, 270 px)
+favicon.ico                    https://hitechcloud.vn/favicon.ico
+
+The app icons in this repository are made from hitechcloud500.png by
+tools/rebrand/icons.py: scaled and centred on a plain square, nothing drawn.
+
+The HiTechCloud name and logo are trademarks of Pho Tue Software Solutions JSC.
+The GPL covers this program's code; it grants no right to the trademarks.

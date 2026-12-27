@@ -1,0 +1,20 @@
+HiTechCloud Mail — Homebrew tap (hitechcloudvn/homebrew-tap)
+Copyright (c) 2026 Pho Tue Software Solutions JSC (HiTechCloud), for the modifications.
+
+The HiTechCloud Mail cask is a MODIFIED VERSION of the Nimbra Homebrew tap:
+
+  Original work:   https://github.com/nimbra-mail/homebrew-tap
+  Based on commit: 9d3cd0cac1bf2f0f40b78af1c2832a93000146bd (2026-12-27)
+  Original author: Luan Gjokaj (Copyright (c) 2026 Luan Gjokaj, see LICENSE)
+
+The original work is licensed under the MIT License (LICENSE, kept unchanged). The
+modifications are licensed under the same MIT License. Its git history is kept in
+this repository (merged with `git merge --allow-unrelated-histories`).
+
+Modified on 2026-12-27 by HiTechCloud (https://hitechcloud.vn): the cask installs
+HiTechCloud Mail (https://github.com/hitechcloudvn/hitechcloud-mail-desktop, a modified
+version of Nimbra desktop under the GPL-3.0-or-later) instead of Nimbra. See
+CHANGES-HITECHCLOUD.md.
+
+This tap is not made, endorsed or supported by the Nimbra authors. The HiTechCloud
+name and logo are trademarks of Pho Tue Software Solutions JSC.

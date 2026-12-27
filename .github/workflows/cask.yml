@@ -1,0 +1,31 @@
+name: Cask
+
+# brew style + audit for the casks in Casks/ (formulae are checked by formula.yml).
+on:
+  push:
+    branches: [main]
+    paths: ['Casks/**', 'cask_renames.json', '.github/workflows/cask.yml']
+  pull_request:
+    paths: ['Casks/**', 'cask_renames.json', '.github/workflows/cask.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  casks:
+    name: brew style and audit
+    runs-on: macos-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - uses: actions/checkout@v4
+      - name: Tap this checkout
+        run: |
+          tap="$(brew --repository)/Library/Taps/hitechcloudvn/homebrew-tap"
+          mkdir -p "$(dirname "$tap")"
+          rm -rf "$tap"
+          ln -s "$GITHUB_WORKSPACE" "$tap"
+      - name: brew style
+        run: brew style --cask hitechcloudvn/tap/hitechcloud-mail
+      - name: brew audit
+        run: brew audit --cask --strict --online hitechcloudvn/tap/hitechcloud-mail
