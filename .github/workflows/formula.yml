@@ -1,0 +1,44 @@
+name: Formula
+
+# brew style + audit + install + test for every formula in Formula/ (casks are not touched here).
+# Kiểm mọi formula trong Formula/: brew style, audit, cài thử, chạy test (không đụng Casks/).
+on:
+  push:
+    branches: [main]
+    paths: ['Formula/**', '.github/workflows/formula.yml']
+  pull_request:
+    paths: ['Formula/**', '.github/workflows/formula.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-13, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@master
+      - uses: actions/checkout@v4
+      - name: Tap this checkout
+        run: |
+          tap_dir="$(brew --repository)/Library/Taps/hitechcloudvn/homebrew-tap"
+          mkdir -p "$(dirname "$tap_dir")"
+          rm -rf "$tap_dir"
+          ln -s "$GITHUB_WORKSPACE" "$tap_dir"
+      - run: brew style Formula/
+      - name: brew audit
+        run: |
+          for f in Formula/*.rb; do
+            brew audit --strict --online --formula "hitechcloudvn/tap/$(basename "$f" .rb)"
+          done
+      - name: brew install + test
+        run: |
+          for f in Formula/*.rb; do
+            n="hitechcloudvn/tap/$(basename "$f" .rb)"
+            brew install --formula "$n"
+            brew test "$n"
+          done
