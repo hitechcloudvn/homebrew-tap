@@ -3,7 +3,6 @@
 class HitechcloudCli < Formula
   desc "Command-line client for the HiTechCloud User API and MCP installers"
   homepage "https://github.com/hitechcloudvn/hitechcloud-cli"
-  version "0.2.1"
   license "MIT"
 
   livecheck do
