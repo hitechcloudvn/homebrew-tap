@@ -1,9 +1,9 @@
 cask "hitechcloud-mail" do
   arch intel: "-Intel"
 
-  version "0.1.91-hitechcloud.3"
-  sha256 arm:   "fa3c682b23785d8ce7d854d1a48a48771dbe95da7597ba87ba2e1a4f5d96e813",
-         intel: "a484edda1d44575409214c327a72bff4110a268be20d67baa05a4e96b738632c"
+  version "0.1.91-hitechcloud.4"
+  sha256 arm:   "e6be238620c90bd7f843fe7f280501f1e8fc2802923fc0d51c465079b9ff8889",
+         intel: "adb9138bba6e153c484982d89dad44b4e0560c3926fa2ab5ef3ab715236ae1f3"
 
   url "https://github.com/hitechcloudvn/hitechcloud-mail-desktop/releases/download/v#{version}/HiTechCloudMail#{arch}-#{version}.dmg"
   name "HiTechCloud Mail"
