@@ -10,7 +10,7 @@ brew install --cask hitechcloudvn/tap/hitechcloud-mail
 
 | Tên | Loại | Là gì | Phiên bản |
 | --- | --- | --- | --- |
-| `hitechcloud-mail` | Cask, công thức cài ứng dụng có giao diện | Ứng dụng thư trên Mac | 0.1.91-hitechcloud.3 |
+| `hitechcloud-mail` | Cask, công thức cài ứng dụng có giao diện | Ứng dụng thư trên Mac | 0.1.91-hitechcloud.4 |
 | `hitechcloud-cli` | Formula, công thức cài công cụ dòng lệnh | Gọi API người dùng của HiTechCloud từ cửa sổ lệnh, trên macOS và Linux | 0.3.0 |
 
 ## Dành cho ai

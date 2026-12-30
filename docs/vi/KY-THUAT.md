@@ -69,6 +69,7 @@ Các bản ứng dụng đã có trong tap, theo `git log -- Casks`:
 
 | Phiên bản | Ngày commit |
 | --- | --- |
+| 0.1.91-hitechcloud.4 | 31/12/2026 |
 | 0.1.91-hitechcloud.3 | 31/12/2026 |
 | 0.1.91-hitechcloud.2 | 30/12/2026 |
 | 0.1.91-hitechcloud.1 | 30/12/2026 |
