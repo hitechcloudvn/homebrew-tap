@@ -8,6 +8,10 @@ Homebrew tap của HiTechCloud. Kho có cask cho [HiTechCloud Mail trên Mac](ht
 
 **Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/homebrew-tap-vi.pptx), [PDF](docs/presentation/homebrew-tap-vi.pdf)
 
+**Tài liệu tiếng Việt**: [mục lục](docs/vi/README.md) · [giới thiệu](docs/vi/GIOI-THIEU.md) · [hướng dẫn](docs/vi/HUONG-DAN-SU-DUNG.md) · [kỹ thuật](docs/vi/KY-THUAT.md)
+
+**Bản đầy đủ**: [PowerPoint](docs/presentation/homebrew-tap-day-du-vi.pptx), [PDF](docs/presentation/homebrew-tap-day-du-vi.pdf) · [Catalog](docs/presentation/homebrew-tap-catalog-vi.pdf) · [Sổ tay kỹ thuật](docs/presentation/homebrew-tap-so-tay-ky-thuat-vi.pdf)
+
 <p align="center"><img src="docs/presentation/images/features-vi.png" alt="Trong tap có gì: hitechcloud-mail; hitechcloud-cli; Mã băm; Gỡ sạch"></p>
 
 ## Cách hoạt động
@@ -22,9 +26,16 @@ brew install --cask hitechcloudvn/tap/hitechcloud-mail
 
 Homebrew thêm tap, tải ứng dụng từ [trang phát hành](https://github.com/hitechcloudvn/hitechcloud-mail-desktop/releases/latest), kiểm tra mã băm rồi đặt `HiTechCloudMail.app` vào thư mục Applications.
 
+Hãy dùng tên đầy đủ như trên: từ Homebrew 6, cách này tin riêng cask bạn vừa gõ. Dùng tên ngắn sau `brew tap` thì có thể phải chạy thêm `brew trust --cask hitechcloudvn/tap/hitechcloud-mail`.
+
 Cần macOS 12 Monterey trở lên, chip Apple hoặc Intel.
 
-Ứng dụng do HiTechCloud ký ad hoc, không có Apple Developer ID và chưa được Apple công chứng. Lần đầu mở, hãy nhấp chuột phải vào ứng dụng rồi chọn **Open**. Cách khác là cài với tuỳ chọn `--no-quarantine` của Homebrew, hoặc chạy lệnh sau khi cài:
+Ứng dụng do HiTechCloud ký ad hoc, không có Apple Developer ID và chưa được Apple công chứng, nên macOS chặn ở lần mở đầu:
+
+- **macOS 15 trở lên:** mở ứng dụng một lần, rồi vào **System Settings › Privacy & Security** và chọn **Open Anyway**.
+- **macOS 12 đến 14:** nhấp chuột phải vào ứng dụng rồi chọn **Open**.
+
+Cách khác là chạy lệnh dưới đây sau khi cài. Tuỳ chọn `--no-quarantine` đã bị Homebrew tắt.
 
 ```sh
 xattr -dr com.apple.quarantine /Applications/HiTechCloudMail.app

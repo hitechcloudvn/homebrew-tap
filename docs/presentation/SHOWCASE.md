@@ -8,6 +8,8 @@ Install HiTechCloud Mail and the HiTechCloud CLI with one brew command each.
 
 Download: [PowerPoint](homebrew-tap-en.pptx) · [PDF](homebrew-tap-en.pdf)
 
+Full set in Vietnamese: [deck](homebrew-tap-day-du-vi.pdf) · [catalog](homebrew-tap-catalog-vi.pdf) · [handbook](homebrew-tap-so-tay-ky-thuat-vi.pdf) · [guides](../vi/README.md)
+
 ## Why install through Homebrew
 
 | Before | With this project |
@@ -38,7 +40,7 @@ Download: [PowerPoint](homebrew-tap-en.pptx) · [PDF](homebrew-tap-en.pdf)
 
 1. Install Homebrew if you do not have it
 2. Run the cask command
-3. Right-click the app and choose Open the first time
+3. Open the app once, then choose Open Anyway in System Settings › Privacy & Security (macOS 12 to 14: right-click › Open)
 
 ```bash
 # HiTechCloud Mail for Mac
