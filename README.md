@@ -6,6 +6,8 @@
 
   <h1>HiTechCloud Mail for Homebrew</h1>
 
+  <p><strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a></p>
+
   <p><strong>One command, and HiTechCloud Mail is on your Mac.</strong></p>
 
   <p>
