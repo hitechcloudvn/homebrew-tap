@@ -8,6 +8,8 @@ Cài HiTechCloud Mail và HiTechCloud CLI, mỗi thứ một lệnh brew.
 
 Tải về: [PowerPoint](homebrew-tap-vi.pptx) · [PDF](homebrew-tap-vi.pdf)
 
+Bản đầy đủ: [PowerPoint](homebrew-tap-day-du-vi.pptx) · [PDF](homebrew-tap-day-du-vi.pdf) · [Catalog](homebrew-tap-catalog-vi.pdf) · [Sổ tay kỹ thuật](homebrew-tap-so-tay-ky-thuat-vi.pdf) · [Tài liệu tiếng Việt](../vi/README.md)
+
 ## Vì sao nên cài qua Homebrew
 
 | Trước đây | Với dự án này |
@@ -38,7 +40,7 @@ Tải về: [PowerPoint](homebrew-tap-vi.pptx) · [PDF](homebrew-tap-vi.pdf)
 
 1. Cài Homebrew nếu máy chưa có
 2. Chạy lệnh cask
-3. Lần đầu mở, nhấp chuột phải vào ứng dụng rồi chọn Open
+3. Mở ứng dụng một lần, rồi chọn Open Anyway trong System Settings › Privacy & Security (macOS 12 đến 14: nhấp chuột phải, chọn Open)
 
 ```bash
 # HiTechCloud Mail for Mac

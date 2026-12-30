@@ -8,6 +8,8 @@ The Homebrew tap of HiTechCloud. It holds a cask for [HiTechCloud Mail for Mac](
 
 **Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/homebrew-tap-en.pptx), [PDF](docs/presentation/homebrew-tap-en.pdf)
 
+**Full set in Vietnamese**: [guides](docs/vi/README.md) · [deck](docs/presentation/homebrew-tap-day-du-vi.pdf) · [catalog](docs/presentation/homebrew-tap-catalog-vi.pdf) · [handbook](docs/presentation/homebrew-tap-so-tay-ky-thuat-vi.pdf)
+
 <p align="center"><img src="docs/presentation/images/features-en.png" alt="What the tap contains: hitechcloud-mail; hitechcloud-cli; Checksums; Clean removal"></p>
 
 ## How it works
@@ -21,13 +23,19 @@ brew install --cask hitechcloudvn/tap/hitechcloud-mail
 ```
 
 Homebrew adds the tap, trusts HiTechCloud Mail's cask (you named it in full, so you chose it), checks the download
-against its checksum, and puts `HiTechCloudMail.app` in your Applications folder.
+against its checksum, and puts `HiTechCloudMail.app` in your Applications folder. With the short name after `brew tap`,
+Homebrew 6 may ask for `brew trust --cask hitechcloudvn/tap/hitechcloud-mail` first.
 
 HiTechCloud Mail needs macOS 12 Monterey or later, on Apple silicon or Intel.
 
-The app is signed ad hoc by HiTechCloud, not with an Apple Developer ID, and is not notarized. Homebrew's
-`--no-quarantine` (or `xattr -dr com.apple.quarantine /Applications/HiTechCloudMail.app` after installing) lets
-macOS open it without the Gatekeeper warning; otherwise right-click the app › Open the first time.
+The app is signed ad hoc by HiTechCloud, not with an Apple Developer ID, and is not notarized, so
+macOS blocks it the first time:
+
+- **macOS 15 or later:** open the app once, then choose **System Settings › Privacy & Security › Open Anyway**.
+- **macOS 12 to 14:** right-click the app › **Open**.
+
+Or run `xattr -dr com.apple.quarantine /Applications/HiTechCloudMail.app` after installing. Homebrew has disabled its
+`--no-quarantine` option.
 
 ## Updates
 
